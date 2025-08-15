@@ -1,4 +1,4 @@
-# SignFlow - Digital Document Signing Platform
+# SignFlow - Digital PDF signing and managing platform
 
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
